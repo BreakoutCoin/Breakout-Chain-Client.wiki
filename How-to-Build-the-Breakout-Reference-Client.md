@@ -41,7 +41,7 @@ Here's a script that can do it:
     mkdir -p "${BOOST_ROOT}"
     cd "${BOOST_SOURCE_DIR}"
     ./bootstrap.sh
-    ./b2 --prefix="${BOOST_ROOT}" --build-dir="${BOOST_BUILD_DIR}" link=static install
+    ./b2 -j "${CORES}" --prefix="${BOOST_ROOT}" --build-dir="${BOOST_BUILD_DIR}" link=static install
 
     mkdir -p "${COIN_DIR}"
     cd "${COIN_DIR}"
