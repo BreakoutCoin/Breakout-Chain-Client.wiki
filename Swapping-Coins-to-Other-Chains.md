@@ -11,6 +11,10 @@ sure you understand how to use the swapping service you specify.
 If you want to provide a swapping service for Breakout Chain assets,
 please submit a pull request along with links here.
 
+Services listed here will be supported in the official Breakout
+Chain explorer repository. For best support, request a listing
+here before going live.
+
 ## Swapping Services
 
 Use these identifiers in the GUI wallet chain swap dialog and the
