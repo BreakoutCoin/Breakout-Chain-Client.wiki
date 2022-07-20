@@ -6,6 +6,10 @@ This page describes how to swap coins to other chains on the Breakout Chain side
 It is best to only use services listed here. Also make
 sure you understand how to use the swapping service you specify.
 
+## New Services
+
+If you want to provide a swapping service for Breakout Chain assets,
+please submit a pull request along with links here.
 
 ## Swapping Services
 
