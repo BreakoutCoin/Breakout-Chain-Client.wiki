@@ -21,5 +21,5 @@ Use these identifiers in the GUI wallet chain swap dialog and the
 `swaptochain` RPC command (`<service>` argument).
 
  ID | Swap Service Name | Chain
-----|---------------------------|----------------------------------
-0   | Official Swap to Ethereum | [Ethereum](https://ethereum.org/)
+----|--------------------------------|----------------------------------
+0   | Official Deck Swap to Ethereum | [Ethereum](https://ethereum.org/)
