@@ -22,4 +22,4 @@ Use these identifiers in the GUI wallet chain swap dialog and the
 
  ID | Swap Service Name | Chain
 ----|--------------------------------|----------------------------------
-0   | Official TheDeck.Rocks Swap    | [Ethereum](https://ethereum.org/)
+0   | [Official TheDeck.Rocks Swap](https://github.com/BreakoutCoin/Breakout-Chain-Client/wiki/Official-TheDeck.Rocks-Swap-Instructions)    | [Ethereum](https://ethereum.org/)
