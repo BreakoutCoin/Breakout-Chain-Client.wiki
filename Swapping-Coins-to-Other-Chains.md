@@ -20,9 +20,9 @@ here before going live.
 Use these identifiers in the GUI wallet chain swap dialog and the
 `swaptochain` RPC command (`<service>` argument).
 
- ID | Swap Service Name | Chain
-----|--------------------------------|----------------------------------
-1   | [Official TheDeck.Rocks Swap][rocks_swap] | [Ethereum][ethereum]
+ ID | Swap Service Name | Chain | Nickname
+----|-------------------|-------|----------
+1   | [Official TheDeck.Rocks Swap][rocks_swap] | [Ethereum][ethereum] | SWAP_DECKROCKS 
 
 
 [rocks_swap]: https://github.com/BreakoutCoin/Breakout-Chain-Client/wiki/Official-TheDeck.Rocks-Swap-Instructions
