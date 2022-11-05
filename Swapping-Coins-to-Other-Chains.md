@@ -21,7 +21,8 @@ Use these identifiers in the GUI wallet chain swap dialog and the
 `swaptochain` RPC command (`<service>` argument).
 
  ID | Swap Provider Name | Chain | Nickname
-----|-------------------|-------|----------
+----|--------------------|-------|----------
+0   | Test | None | N/A
 1   | [Official TheDeck.Rocks Swap][rocks_swap] | [Ethereum][ethereum] | SWAP_DECKROCKS 
 
 Nickname is an implementation detail for developers working on the reference client.
